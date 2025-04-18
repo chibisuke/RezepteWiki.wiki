@@ -1,0 +1,141 @@
+This is METAFONT, Version 2.7182818 (TeX Live 2020/Debian) (preloaded base=mf 2023.4.26)  18 APR 2025 11:15
+**Kraut-Hackfleisch-Pfanne.txt Kraut-Hackfleisch-Pfanne.md
+(Kraut-Hackfleisch-Pfanne.txt
+! Text line contains an invalid character.
+l.2 1/2	Wei√
+            ükohl
+? 
+! Text line contains an invalid character.
+l.2 1/2	Wei√ü
+             kohl
+? 
+! Interruption.
+l.3 
+    300 g	Hackfleisch
+? 
+>> Zwiebel1
+>> 2Wei.kohl300g.Hackfleisch1
+! Not implemented: (unknown numeric)/(unknown numeric).
+<to be read again> 
+                   /
+l.4 1/
+      2 dose  Tomaten (gew√ºrfelt)
+? 
+>> 2Wei.kohl300g.Hackfleisch1
+>> 2dose.Tomaten
+! Not implemented: (unknown numeric)/(unknown numeric).
+<to be read again> 
+                   (
+l.4 1/2 dose  Tomaten (
+                       gew√ºrfelt)
+? 
+>> 2dose.Tomaten
+! Isolated expression.
+<to be read again> 
+                   (
+l.4 1/2 dose  Tomaten (
+                       gew√ºrfelt)
+? 
+! Extra tokens will be flushed.
+<to be read again> 
+                   (
+l.4 1/2 dose  Tomaten (
+                       gew√ºrfelt)
+? 
+! Text line contains an invalid character.
+l.4 1/2 dose  Tomaten (gew√
+                           ºrfelt)
+? 
+! Text line contains an invalid character.
+l.4 1/2 dose  Tomaten (gew√º
+                            rfelt)
+? 
+! Text line contains an invalid character.
+l.6 1 EL	√
+          ñl
+? 
+! Text line contains an invalid character.
+l.6 1 EL	√ñ
+           l
+? 
+! Text line contains an invalid character.
+l.9         Br√
+               ºhw√ºrfel
+? 
+! Text line contains an invalid character.
+l.9         Br√º
+                hw√ºrfel
+? 
+! Text line contains an invalid character.
+l.9         Br√ºhw√
+                   ºrfel
+? 
+! Text line contains an invalid character.
+l.9         Br√ºhw√º
+                    rfel
+? 
+! Text line contains an invalid character.
+l.10         K√
+               ºmmel
+? 
+! Text line contains an invalid character.
+l.10         K√º
+                mmel
+? 
+! Text line contains an invalid character.
+l.13 Den Wei√
+             ükohl in Streifen schneiden. Das Hackfleisch in dem √ñl anbraten,
+? 
+! Text line contains an invalid character.
+l.13 Den Wei√ü
+              kohl in Streifen schneiden. Das Hackfleisch in dem √ñl anbraten,
+? 
+! Text line contains an invalid character.
+l.13 ...reifen schneiden. Das Hackfleisch in dem √
+                                                  ñl anbraten,
+? 
+! Text line contains an invalid character.
+l.13 ...eifen schneiden. Das Hackfleisch in dem √ñ
+                                                  l anbraten,
+? 
+! Text line contains an invalid character.
+l.14 die Kohlstreifen dazugeben und kr√
+                                       §ftig mit anbraten. Mit Salz, Pfeffer
+? 
+! Text line contains an invalid character.
+l.14 die Kohlstreifen dazugeben und kr√§
+                                        ftig mit anbraten. Mit Salz, Pfeffer
+? 
+! Text line contains an invalid character.
+l.15 und Paprikapulver w√
+                         ºrzen. Danach mit dem Wasser abl√∂schen und die
+? 
+! Text line contains an invalid character.
+l.15 und Paprikapulver w√º
+                          rzen. Danach mit dem Wasser abl√∂schen und die
+? 
+! Text line contains an invalid character.
+l.15 ...pulver w√ºrzen. Danach mit dem Wasser abl√
+                                                  ∂schen und die
+? 
+! Text line contains an invalid character.
+l.15 ...ulver w√ºrzen. Danach mit dem Wasser abl√∂
+                                                  schen und die
+? 
+! Text line contains an invalid character.
+l.16 Tomaten einr√
+                  ºhren. Unter R√ºhren alles aufkochen lassen. Zugedeckt
+? 
+! Text line contains an invalid character.
+l.16 Tomaten einr√º
+                   hren. Unter R√ºhren alles aufkochen lassen. Zugedeckt
+? 
+! Text line contains an invalid character.
+l.16 Tomaten einr√ºhren. Unter R√
+                                 ºhren alles aufkochen lassen. Zugedeckt
+? 
+! Text line contains an invalid character.
+l.16 Tomaten einr√ºhren. Unter R√º
+                                  hren alles aufkochen lassen. Zugedeckt
+? 
+! Text line contains a
